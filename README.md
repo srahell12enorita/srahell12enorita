@@ -4,7 +4,7 @@ Hi there! I'm Rita, and this GitHub account is dedicated to learning, experiment
 and sharing educational projects. Whether it's coding practice, tutorials, or academic work, you'll find it all here.
 
 Feel free to explore and learn with me!
-Hi there 👋
+
 
 <!--
 **srahell12enorita/srahell12enorita** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
